@@ -1,5 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+.svelte-kit/
+build/
+dist/
+
+# Cloudflare
+.wrangler/
+.dev.vars
+
+# Environment and secrets
+.env
+.env.*
 secrets.json
+*.local
+
+# Logs
 *.log
-__pycache__/
+npm-debug.log*
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python (legacy)
+__pycache__/
+*.pyc
+
+# Claude Code
 .claude/
+
+# Test coverage
+coverage/
+
+# Misc
+*.bak
+*.tmp
