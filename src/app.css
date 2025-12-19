@@ -1,0 +1,7 @@
+/* Global styles for Fiction House Publishing */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* TODO: Add custom base styles */
+/* TODO: Import fonts (Lexend, Merriweather) */

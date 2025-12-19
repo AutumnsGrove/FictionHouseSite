@@ -5,17 +5,26 @@
 ---
 
 ## Project Purpose
-[Fill in: What this project does - 1-2 sentences]
+Fiction House Publishing is a publishing house portfolio site featuring a book catalog, blog, about page, and contact form. Built on GroveEngine as a single-tenant deployment leveraging the existing tenant architecture.
 
 ## Tech Stack
-[Fill in: Technologies, frameworks, and languages used]
-- Language:
-- Framework:
-- Key Libraries:
-- Package Manager:
+- **Language:** TypeScript
+- **Framework:** SvelteKit 2.0+ with Svelte 5
+- **Styling:** Tailwind CSS
+- **Database:** Cloudflare D1 (SQLite)
+- **Storage:** Cloudflare R2 (images, book covers)
+- **Auth:** Heartwood (GroveAuth) via engine
+- **Hosting:** Cloudflare Pages
+- **Package Manager:** pnpm
+- **Key Libraries:** @autumnsgrove/groveengine, resend
 
 ## Architecture Notes
-[Fill in: Key architectural decisions, patterns, or structure]
+- Single-tenant deployment using GroveEngine infrastructure
+- Uses existing tenant tables (tenants, posts, pages, media) from engine
+- Custom `books` table for book catalog functionality
+- Grove green color palette with warm, cozy bookshop aesthetic
+- Light mode default with dark mode toggle
+- See `docs/PROJECT-SPEC.md` for complete specification
 
 ---
 
@@ -173,5 +182,5 @@ For all detailed guides, workflows, and examples, see:
 
 ---
 
-*Last updated: 2025-11-28*
-*Model: Claude Sonnet 4.5*
+*Last updated: 2025-12-19*
+*Project: Fiction House Publishing*

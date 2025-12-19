@@ -1,0 +1,29 @@
+name = "fiction-house-publishing"
+main = ".svelte-kit/cloudflare/_worker.js"
+compatibility_date = "2024-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[site]
+bucket = ".svelte-kit/cloudflare"
+
+# D1 Database
+[[d1_databases]]
+binding = "DB"
+database_name = "fiction-house-db"
+database_id = "YOUR_DATABASE_ID_HERE"
+
+# R2 Storage for images
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "fiction-house-assets"
+
+# Environment variables
+[vars]
+SITE_NAME = "Fiction House Publishing"
+GROVEAUTH_URL = "https://auth.grove.place"
+GROVEAUTH_CLIENT_ID = "fiction-house"
+CONTACT_EMAIL = "contact@fictionhouse.com"
+
+# Production secrets (set via wrangler secret)
+# GROVEAUTH_CLIENT_SECRET
+# RESEND_API_KEY
