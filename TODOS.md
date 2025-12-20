@@ -17,7 +17,7 @@
 - [x] Run svelte-check and fix all errors
 - [x] Commit and push Phase 1 implementation
 
-## Phase 2: Database & Auth
+## Phase 2: Database & Auth (SKIPPED - to be done later)
 
 - [ ] Create D1 database on Cloudflare
 - [ ] Run engine migrations (tenants, posts, pages, media)
@@ -27,22 +27,26 @@
 - [ ] Implement admin layout protection
 - [ ] Test admin access
 
-## Phase 3: Core Pages
+## Phase 3: Core Pages ✅ COMPLETED (2025-12-20)
 
-- [ ] Implement HeroSection component
-- [ ] Implement FeaturedBooks component
-- [ ] Build Homepage with hero and featured books
-- [ ] Implement BookCard component
-- [ ] Implement BookGrid component
-- [ ] Build Books listing page (/books)
-- [ ] Implement BookDetail component
-- [ ] Build individual Book page (/books/[slug])
-- [ ] Build About page (load from D1 pages table)
-- [ ] Implement ContactForm component
-- [ ] Build Contact page with form
-- [ ] Implement contact form API endpoint (/api/contact)
-- [ ] Build Blog listing page (/blog)
-- [ ] Build Blog post page (/blog/[slug])
+- [x] Implement HeroSection component
+- [x] Implement FeaturedBooks component
+- [x] Build Homepage with hero and featured books
+- [x] Implement BookCard component
+- [x] Implement BookGrid component
+- [x] Build Books listing page (/books)
+- [x] Implement BookDetail component
+- [x] Build individual Book page (/books/[slug])
+- [x] Build About page (using mock data for now)
+- [x] Implement ContactForm component
+- [x] Build Contact page with form
+- [x] Implement contact form API endpoint (/api/contact)
+- [x] Build Blog listing page (/blog)
+- [x] Build Blog post page (/blog/[slug])
+- [x] Create mock data for development (`src/lib/data/mockData.ts`)
+- [x] Run svelte-check and fix all errors
+
+**Note:** Phase 3 uses mock data in `src/lib/data/mockData.ts` until Phase 2 (Database & Auth) is completed.
 
 ## Phase 4: Admin Extensions
 
@@ -66,15 +70,15 @@
 
 ## Success Criteria
 
-- [ ] Homepage loads with featured books
-- [ ] Book catalog displays all published books
-- [ ] Individual book pages show full details with purchase links
-- [ ] Blog posts display correctly with rendered markdown
+- [x] Homepage loads with featured books
+- [x] Book catalog displays all published books
+- [x] Individual book pages show full details with purchase links
+- [x] Blog posts display correctly with rendered markdown
 - [ ] About page content is editable via admin
-- [ ] Contact form sends email via Resend
+- [x] Contact form sends email via Resend (when configured)
 - [ ] Admin panel accessible after auth
 - [ ] Books manageable via admin (CRUD)
-- [ ] Dark mode toggle works
+- [x] Dark mode toggle works
 - [ ] Responsive on all device sizes
 - [ ] Deploys successfully to Cloudflare Pages
 
