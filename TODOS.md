@@ -4,6 +4,20 @@
 
 ---
 
+## Current Status: READY FOR INITIAL DEPLOYMENT
+
+The site is ready to deploy to Cloudflare Pages with mock data. All core pages are functional and the build passes successfully.
+
+### To Deploy (Cloudflare Setup)
+
+1. Run `pnpm run build` to build the site
+2. Run `pnpm run deploy` to deploy to Cloudflare Pages
+3. (Optional) Set `RESEND_API_KEY` secret in Cloudflare for contact form emails
+
+The site will work with mock data - no database setup required for initial deployment.
+
+---
+
 ## Phase 1: Foundation ✅ COMPLETED (2025-12-20)
 
 - [x] Install dependencies (`pnpm install`)
@@ -17,7 +31,9 @@
 - [x] Run svelte-check and fix all errors
 - [x] Commit and push Phase 1 implementation
 
-## Phase 2: Database & Auth (SKIPPED - to be done later)
+## Phase 2: Database & Auth (DEFERRED)
+
+> Not needed for initial deployment with mock data. Complete when ready for admin/CMS functionality.
 
 - [ ] Create D1 database on Cloudflare
 - [ ] Run engine migrations (tenants, posts, pages, media)
@@ -46,9 +62,9 @@
 - [x] Create mock data for development (`src/lib/data/mockData.ts`)
 - [x] Run svelte-check and fix all errors
 
-**Note:** Phase 3 uses mock data in `src/lib/data/mockData.ts` until Phase 2 (Database & Auth) is completed.
+## Phase 4: Admin Extensions (DEFERRED)
 
-## Phase 4: Admin Extensions
+> Requires Phase 2 (Database & Auth) to be completed first.
 
 - [ ] Add Books management to admin panel
 - [ ] Create book editor form with cover upload
@@ -58,7 +74,8 @@
 
 ## Phase 5: Polish & Deploy
 
-- [ ] Verify dark mode toggle works across all pages
+- [x] Verify dark mode toggle works across all pages
+- [x] Build passes successfully
 - [ ] Responsive design testing (mobile, tablet, desktop)
 - [ ] Add SEO meta tags to all pages
 - [ ] Performance optimization
@@ -70,18 +87,22 @@
 
 ## Success Criteria
 
+### For Initial Deployment (Mock Data)
 - [x] Homepage loads with featured books
 - [x] Book catalog displays all published books
 - [x] Individual book pages show full details with purchase links
 - [x] Blog posts display correctly with rendered markdown
+- [x] Contact form works (emails send when RESEND_API_KEY configured)
+- [x] Dark mode toggle works
+- [x] Site builds without errors
+
+### For Full Production (Future)
 - [ ] About page content is editable via admin
-- [x] Contact form sends email via Resend (when configured)
 - [ ] Admin panel accessible after auth
 - [ ] Books manageable via admin (CRUD)
-- [x] Dark mode toggle works
 - [ ] Responsive on all device sizes
 - [ ] Deploys successfully to Cloudflare Pages
 
 ---
 
-*Last updated: 2025-12-20*
+*Last updated: 2025-12-21*
