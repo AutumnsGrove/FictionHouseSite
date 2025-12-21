@@ -29,7 +29,7 @@
   }
 
   a {
-    @apply text-primary hover:text-primary-dark dark:text-primary-300 dark:hover:text-primary-200;
+    @apply text-primary hover:text-primary-700 dark:text-primary-300 dark:hover:text-primary-200;
     @apply transition-colors duration-200;
   }
 
@@ -43,7 +43,7 @@
 @layer components {
   .btn-primary {
     @apply bg-primary text-white px-6 py-3 rounded-lg font-medium;
-    @apply hover:bg-primary-dark transition-colors duration-200;
+    @apply hover:bg-primary-700 transition-colors duration-200;
     @apply focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
     @apply dark:bg-primary-600 dark:hover:bg-primary-700;
   }
